@@ -1,12 +1,15 @@
 tap "anomalyco/tap", "https://github.com/anomalyco/homebrew-tap.git", trusted: true
 tap "dashlane/tap", trusted: true
 tap "dimentium/autoraise", trusted: true
-tap "facebook/fb", trusted: true
 tap "fayazara/tap"
+tap "floci-io/floci"
+tap "frigadehq/yogurt"
 tap "goodwithtech/r", trusted: true
+tap "meta/fb", "https://github.com/meta/homebrew-fb.git", trusted: true
 tap "mhaeuser/mhaeuser", trusted: true
 tap "mistertea/et", trusted: true
 tap "mobile-dev-inc/tap", trusted: true
+tap "stablyai/orca"
 tap "steipete/tap", trusted: true
 tap "withgraphite/tap", trusted: true
 tap "wix-incubator/brew", "https://github.com/wix-incubator/homebrew-brew.git", trusted: true
@@ -22,8 +25,6 @@ brew "autoconf"
 brew "automake"
 # Terminal bandwidth utilization tool
 brew "bandwhich"
-# Cryptography and SSL/TLS Toolkit
-brew "openssl@3"
 # Clone of cat(1) with syntax highlighting and Git integration
 brew "bat"
 # GNU binary tools for native development
@@ -42,6 +43,8 @@ brew "cloudflared"
 brew "cmake"
 # Generates code snapshots in various formats
 brew "codesnap"
+# Create and run Linux containers using lightweight virtual machines
+brew "container"
 # GNU multiple precision arithmetic library
 brew "gmp"
 # GNU File, Shell, and Text utilities
@@ -52,6 +55,8 @@ brew "croc"
 brew "ctop"
 # Get a file from an HTTP, HTTPS or FTP server
 brew "curl"
+# Process manager for dev and prod
+brew "dekit"
 # Library for command-line editing
 brew "readline"
 # File comparison utilities
@@ -64,6 +69,8 @@ brew "doggo"
 brew "dprint"
 # Perl lib for reading and writing EXIF metadata
 brew "exiftool"
+# Cryptography and SSL/TLS Toolkit
+brew "openssl@3"
 # Modern, maintained replacement for ls
 brew "eza"
 # Like neofetch, but much faster because written mostly in C
@@ -118,6 +125,12 @@ brew "grep"
 brew "hadolint"
 # World's fastest and most advanced password recovery utility
 brew "hashcat"
+# Agent multiplexer that lives in your terminal
+brew "herdr"
+# Search tool like grep and The Silver Searcher
+brew "ripgrep"
+# Self-improving AI agent that creates skills from experience
+brew "hermes-agent"
 # Fast and powerful log viewer and processor
 brew "hl"
 # Bash and zsh history suggest box
@@ -130,6 +143,8 @@ brew "icu4c@77"
 brew "imagemagick"
 # GNU utilities for networking
 brew "inetutils"
+# CLI tool for searching and downloading app packages from the iOS App Store
+brew "ipatool"
 # JQ clone focussed on correctness, speed, and simplicity
 brew "jaq"
 # Git-compatible distributed version control system
@@ -168,8 +183,6 @@ brew "lnav"
 brew "make"
 # Mac App Store command-line interface
 brew "mas"
-# Polyglot runtime manager (asdf rust clone)
-brew "mise"
 # Simple tool to make locally trusted development certificates
 brew "mkcert"
 # Deep clean and optimize your Mac
@@ -180,8 +193,6 @@ brew "monolith"
 brew "moreutils"
 # Remote terminal application
 brew "mosh"
-# Run multiple commands in parallel
-brew "mprocs"
 # Ambitious Vim-fork focused on extensibility and agility
 brew "neovim"
 # Port scanning utility for large networks
@@ -192,8 +203,6 @@ brew "nss"
 brew "oasdiff"
 # Command-line Git information tool
 brew "onefetch"
-# Search tool like grep and The Silver Searcher
-brew "ripgrep"
 # AI coding agent, built for the terminal
 brew "opencode"
 # Swiss-army knife of markup format conversion
@@ -282,10 +291,12 @@ brew "zoxide"
 brew "zsh"
 # Command-line interface for Dashlane
 brew "dashlane/tap/dashlane-cli"
-# Companion server for automating iOS Simulators
-brew "facebook/fb/idb-companion"
+# Official CLI for the Floci local AWS emulator
+brew "floci-io/floci/floci", trusted: true
 # Simple security auditing, helping build the Best Docker Images
 brew "goodwithtech/r/dockle"
+# Companion server for automating iOS Simulators
+brew "meta/fb/idb-companion"
 # Remote terminal with IP roaming
 brew "mistertea/et/et"
 # The easiest way to automate UI testing for your mobile app
@@ -300,12 +311,12 @@ cask "affinity"
 cask "airbuddy"
 # GraphQL client
 cask "altair-graphql-client"
+# Command-line interface for Android app development with AI agents
+cask "android-cli"
 # Transfer files from and to an Android smartphone
 cask "android-file-transfer"
 # Agent orchestration platform
 cask "antigravity"
-# Terminal interface for Antigravity agents
-cask "antigravity-cli"
 # Focus-follows-mouse
 cask "dimentium/autoraise/autoraiseapp"
 # Virtual Audio Driver
@@ -328,14 +339,16 @@ cask "claude"
 cask "claude-code"
 # OpenAI's coding agent that runs in your terminal
 cask "codex"
+# Web browser with integrated AI assistant
+cask "comet"
+# Claude code parallelisation
+cask "conductor"
 # Allows switching between application windows
 cask "contexts"
 # Plain-text editor for web pages, program source codes and more
 cask "coteditor"
-# Write, edit, and chat about your code with AI
-cask "cursor"
-# Command-line agent for Cursor
-cask "cursor-cli"
+# Plugin-based AI agent desktop application
+cask "deepseek-harness"
 # Coding agent with Devin Cloud integration
 cask "devin-cli"
 # Agentic IDE with AI agent command center
@@ -356,9 +369,13 @@ cask "ferdium"
 cask "figma"
 # Web browser
 cask "firefox@developer-edition"
+# Fira Code patched with Nerd Fonts developer icons
 cask "font-fira-code-nerd-font"
+# Hack patched with Nerd Fonts developer icons
 cask "font-hack-nerd-font"
+# Iosevka patched with Nerd Fonts developer icons
 cask "font-iosevka-nerd-font"
+# Monaspace patched with Nerd Fonts developer icons
 cask "font-monaspice-nerd-font"
 # Tool that helps teams design every part of the product experience
 cask "framer"
@@ -380,14 +397,22 @@ cask "google-drive"
 cask "google-gemini"
 # Grammarly for desktop
 cask "grammarly-desktop"
+# AI teammates that work across your apps and tools
+cask "grok-bot"
 # Extensible coding agent for the terminal
 cask "grok-build"
+# Write, edit, and chat about your code with AI
+cask "grok-build-app"
 # Open-source video transcoder
 cask "handbrake-app"
-# Speech to text application
-cask "handy"
 # Chromium-based web browser
 cask "helium-browser"
+# Desktop app for terminals and coding agents
+cask "herdr-app"
+# Open-source desktop AI agent
+cask "hermes-desktop"
+# Local voice dictation
+cask "anomalyco/tap/hex", trusted: true
 # Free and open-source media player
 cask "iina"
 # Tool to optimise images to a smaller size
@@ -424,14 +449,16 @@ cask "logitech-g-hub"
 cask "lulu"
 # Mouse utility to add gesture functions and smooth scrolling to 3rd party mice
 cask "mac-mouse-fix"
+# Tool to create bootable USB installers
+cask "macusb"
 # Multi-platform web browser
 cask "microsoft-edge"
 # App for launching iOS and Android simulators
 cask "minisim"
 # Intercept, modify, replay, save HTTP/S traffic
 cask "mitmproxy"
-# AI assistant for managing tasks, projects, and long-term goals
-cask "muse"
+# Open-source download manager
+cask "motrix"
 # Interactive terminal coding agent
 cask "muse-code"
 # Visual tool to design, develop and administer MySQL servers
@@ -446,16 +473,22 @@ cask "notion"
 cask "obs"
 # Knowledge base that works on top of a local folder of plain text Markdown files
 cask "obsidian"
+# Desktop and web interface for OpenCode AI agent
+cask "openchamber"
 # AI coding agent desktop client
 cask "opencode-desktop"
 # Web browser
 cask "opera"
 # Replacement for Docker Desktop
 cask "orbstack"
+# IDE for orchestrating AI coding agents across terminals and worktrees
+cask "stablyai/orca/orca", trusted: true
 # WebKit based web browser
 cask "orion"
 # Rhythm game
 cask "osu"
+# Self-hosted daemon for AI coding agents
+cask "paseo"
 # Sideload iOS apps and games
 cask "playcover-community"
 # HTTP debugging proxy
@@ -464,12 +497,16 @@ cask "proxyman"
 cask "qmk-toolbox"
 # Control your tools with a few keystrokes
 cask "raycast"
+# Ebook reader
+cask "readest"
 # Window snapping tool
 cask "rectangle-pro"
 # GUI for streamlined Redis application development
 cask "redis-insight"
 # Simple menu bar app to view and interact with reminders
 cask "reminders-menubar"
+# Photoshop alternative
+cask "robbietilton-compositor"
 # Open source virtual/remote desktop application
 cask "rustdesk"
 # Native macOS menu bar screenshot and screen recording tool
@@ -486,6 +523,8 @@ cask "slack"
 cask "spotify"
 # Video game digital distribution service
 cask "steam"
+# Native Discord client
+cask "swiftcord"
 # Minimal GUI for AI code agents
 cask "t3-code"
 # Messaging app with a focus on speed and security
@@ -496,6 +535,8 @@ cask "tg-pro"
 cask "thebrowsercompany-dia"
 # Instant fuzzy finder for files including system and hidden files
 cask "thelowtechguys-cling"
+# Agentic development environment
+cask "thinkrail"
 # Web browser focusing on security
 cask "tor-browser"
 # AI image upscaler
@@ -514,10 +555,16 @@ cask "whatsapp"
 cask "xkey"
 # REST, GraphQL and gRPC client
 cask "yaak"
+# Private, local meeting notes
+cask "frigadehq/yogurt/yogurt", trusted: true
 # Messaging and calling application
 cask "zalo"
+# AI-assisted development environment
+cask "zcode"
 # Multiplayer code editor
 cask "zed"
+# Multiplayer environment for coding with agents
+cask "zed-delta"
 # Gecko based web browser
 cask "zen"
 # Video communication and virtual meeting platform
@@ -546,15 +593,3 @@ mas "Velja", id: 1607635845
 mas "Wappalyzer - Technology profiler", id: 1520333300
 mas "Wipr", id: 1662217862
 mas "Xcode", id: 497799835
-go "cmd/go"
-go "cmd/gofmt"
-uv "basedpyright"
-uv "ruff"
-uv "sqlfluff"
-npm "@antfu/ni"
-npm "eslint"
-npm "npq"
-npm "oxfmt"
-npm "oxlint"
-npm "prettier"
-npm "typescript"
