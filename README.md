@@ -10,12 +10,16 @@
 - Install [encrypted DNS profiles](https://github.com/paulmillr/encrypted-dns)
 - Install the Xcode Command Line Tools: `xcode-select --install`
 - Install Rosetta (For Apple Silicon only): `sudo softwareupdate --install-rosetta`
-- Install Homebrew: `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"`
+- Install Mise: `curl -fsSL https://mise.run | sh`
+- Activate Mise: `export PATH="$HOME/.local/bin:$PATH"`
+- Setup Mise completions: `mise completion zsh --install`
 - Login to app store (prepare to install app)
 - Install `Xcode`
 - Agree to Xcode `sudo xcodebuild -license accept`
-- Install pretty much everything else: `eval "$(/opt/homebrew/bin/brew shellenv)" && curl https://raw.githubusercontent.com/huynhducduy/dotfiles/master/Brewfile -s -o Brewfile && brew bundle install`
-- Verify homebrew installation: `brew doctor`
+- Grab a personal access token (classic) at https://github.com/settings/tokens/new
+- `export MISE_GITHUB_TOKEN=""`
+- Install pretty much everything else: `mkdir -p ~/.config/mise && curl https://raw.githubusercontent.com/huynhducduy/dotfiles/master/.config/mise/config.toml -s -o ~/.config/mise/config.toml && mise bootstrap`
+- Verify installation: `mise bootstrap status`
 - Import SSH Keys, GPG Keys
 ```sh
 sudo mkdir ~/.ssh
@@ -73,13 +77,6 @@ mise i
 sudo mkdir /Library/Java/JavaVirtualMachines/zulu-<major version>.jdk
 sudo ln -s ~/.local/share/mise/installs/java/zulu-<major version>/Contents /Library/Java/JavaVirtualMachines/zulu-<major version>.jdk/Contents
 ```
-- Install MySQL from [here](https://dev.mysql.com/downloads/mysql/) (I prefer dmg installation because it come with preference menu), remember to `mysql_secure_installation`
-- Config for MySQL:
-```
-echo 'export PATH=/usr/local/mysql/bin:$PATH' >> ~/.zshrc
-. ~/.zshrc
-mysql_secure_installation
-```
 - Set `Keka` as default, enable finder extension
 - Set `CotEditor` as default plain text file openner
 - Enable Touch ID for `sudo`: `mo touchid`
@@ -90,7 +87,7 @@ brew uninstall duti
 ```
 - Import config for `Raycast`
 - Config `Logi Options`/`G Hub`
-- Config `Openkey`: modern icon, `ctrl + shift` to switch language
+- Config `xkey`: modern icon, `ctrl + shift` to switch language
 - Open all apps and verify, then check for startup apps.
 - Perform some tweak to the macOS: `sh ./osx.sh`
 - Check the following settings in `System Preferences`:
